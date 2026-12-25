@@ -40,3 +40,5 @@ Run `FLICKSetup.exe` and follow the steps.
 
 - The mouse cursor is not recorded
 - With speakers, your microphone can pick up music even when its volume is 0
+
+- Any advice to improve is welcome
