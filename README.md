@@ -1,5 +1,7 @@
 # FLICK
 
+Notice!! first install takes longer
+
 A lightweight game clipper for Windows. FLICK keeps recent gameplay in memory and saves it when you press a key, say your voice line or get a kill.
 
 **Status:** early test version. It compiles, but the latest recorder and features have not been fully tested on Windows.
