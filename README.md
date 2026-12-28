@@ -1,12 +1,12 @@
 # FLICK
 
+FLICK is a **free Windows cliping softweaR** SETUP VIDEO:(https://www.youtube.com/watch?v=jaeoI87cCz4)
+
+**Status:** Early test version. Not all features have been fully tested on Windows.
+
 **Notice:** The first installation takes longer because it downloads the required tools and builds the app. 
 
 **Notice:** For orc games you have to enter your ingame name in the games tab that it can properly work
-
-FLICK is a **free Windows game clipper** that keeps recent gameplay in a replay buffer and saves it when you press a hotkey, use your voice command, or get a kill.
-
-**Status:** Early test version. Not all features have been fully tested on Windows.
 
 ## Features
 
@@ -35,16 +35,6 @@ The Edit tab is a lightweight, single-clip editor. It includes:
 - Audio volume, mute, fade-in and fade-out controls
 - MP4 export with Faster, Balanced and Compact encoding options, progress feedback and cancellation
 
-Exports are saved as separate files; the original clip is not overwritten. The preview is silent—use **Open original** to listen to the source clip. Exports retain audio unless **Mute** is selected.
-
-The editor works on one clip at a time; it does not include a multi-track timeline.
-
-## App effects and performance
-
-The Themes tab includes sidebar animations such as Globe, Bubbles, Embers, Rain, Starfield, Snow, Matrix, Aurora and Pulse.
-
-**Settings → Performance** offers **Low impact** mode (the default) and **Balanced** mode. Low impact reduces decorative animation, preview resolution and background thumbnail work. It does not change recording quality.
-
 ## How it works
 
 The interface is written in Python using Tkinter. The small C++ recorder (`flickrec`) captures screen and audio using a shared clock.
@@ -65,30 +55,13 @@ The installer is unsigned, so Windows may display a **“Windows protected your 
 
 FLICK checks for updates when it launches. If an update is available, choose **Update now** or **Later**. Updating may take a few minutes, and FLICK reopens automatically.
 
-## Hotkeys
-
-| Key | Action |
-| --- | --- |
-| F9 | Save a clip |
-| F7 | Open or close the quick menu |
-| F10 | Turn recording on or off |
-| F6 | Take a screenshot for marking a kill or weapon icon |
-| Ctrl+Shift+Q | Quit |
-
-## Game setup
-
-- **CS2:** Restart the game after installing FLICK.
-- **Dota 2:** Add `-gamestateintegration` to the game's launch options.
-- **Other games:** Add the game in the Games tab, then mark its kill icon. Enable **Extra** to mark weapons.
-
 ## Known limitations
 
 - The mouse cursor is not recorded.
-- Only the main screen is recorded.
+- Only the main screen is recorded. FOR NOW 
 - The overlay and quick menu work best in borderless windowed mode.
-- With speakers, the microphone may pick up music even when music volume is set to 0.
 - Kill-icon detection may miss animated icons or busy backgrounds.
-- Check your game's anti-cheat and tournament rules before using FLICK.
+- Check your game's anti-cheat and tournament rules before using FLICK. MOST ARE TESTED R6, CS2, DELTA FORCE, ECT
 
 ## Feedback
 
