@@ -24,17 +24,6 @@ FLICK is a **free Windows cliping softweaR** SETUP VIDEO:(https://www.youtube.co
 - Custom themes, overlay shapes, colours, size and opacity
 - Remappable hotkeys and built-in updates
 
-## Edit tab
-
-The Edit tab is a lightweight, single-clip editor. It includes:
-
-- Clip preview, seeking and trim in/out controls
-- Visual effect presets, including Black & White, Vintage, Warm, Cool, Vivid, Cinematic, Vignette, Soft Focus and Sharpen
-- Brightness, contrast and saturation adjustments
-- Playback speed, aspect-ratio cropping and export-size options
-- Audio volume, mute, fade-in and fade-out controls
-- MP4 export with Faster, Balanced and Compact encoding options, progress feedback and cancellation
-
 ## How it works
 
 The interface is written in Python using Tkinter. The small C++ recorder (`flickrec`) captures screen and audio using a shared clock.
