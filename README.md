@@ -2,7 +2,7 @@
 
 **Notice:** The first installation takes longer because it downloads the required tools and builds the app. 
 
-**Notice:** For orc game you have to enter your ingame name in the games tab that it can prperly work
+**Notice:** For orc games you have to enter your ingame name in the games tab that it can prperly work
 
 FLICK is a **free Windows game clipper** that keeps recent gameplay in a replay buffer and saves it when you press a hotkey, use your voice command, or get a kill.
 
